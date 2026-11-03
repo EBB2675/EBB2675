@@ -22,6 +22,7 @@ Currently working at Bundesanstalt für Materialforschung und -prüfung in Berli
 - **mermantics**: An ontology-aware semantic linter for Mermaid data-model diagrams.  
 <https://github.com/EBB2675/mermantics>
 
+  (Check out the test deployment here: https://ebb2675.github.io/mermantics/canvas.html)
 ---
 
 
