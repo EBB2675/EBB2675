@@ -11,7 +11,7 @@ Currently working at Bundesanstalt für Materialforschung und -prüfung in Berli
 ### Active projects
 
 **[mermantics](https://github.com/BAMresearch/mermantics)**
-A place where domain experts and data scientists design data models together. You just draw how your process or data fits together, and mermantics handles the semantics in the background. There's a general mode for process modelling, plus modes for specific communities like materials science, where your model gets checked against an ontology as you go.
+A place where domain experts and data scientists design data models together. You just draw how your process or data fits together, and mermantics handles the semantics in the background.
 [Try it in the browser](https://bamresearch.github.io/mermantics/)
 
 **[Schema Studio](https://github.com/EBB2675/schema-studio)**
