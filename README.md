@@ -8,6 +8,9 @@ I am a quantum chemist, specializing in electronic structure theory with a focus
 
 Currently working at Bundesanstalt für Materialforschung und -prüfung in Berlin as a Senior Data Scientist, focusing on data modeling and interoperability in materials science. Most of what I build is about lowering the barrier: tools that take the semantic heavy lifting off people's hands, so they can get to the science faster.
 
+When I'm not working on data models, you'll probably find me on a volleyball court.
+
+
 ### Active projects
 
 **[mermantics](https://github.com/BAMresearch/mermantics)**
