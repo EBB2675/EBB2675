@@ -21,7 +21,7 @@ A place where domain experts and data scientists design data models together. Yo
 An explorer and editor for materials science data models. It reads the NOMAD schemas and BAM masterdata through LinkML and draws them as diagrams you can click through and edit. The browser version runs fully client side with Pyodide, so there's nothing to install.
 [Try it in the browser](https://ebb2675.github.io/schema-studio/)
 
-**[schematerial](https://github.com/EBB2675/schematerial)** *(early stage)*
+**[schematerial](https://github.com/BAMresearch/schematerial)** *(early stage)*
 Every platform describes the same sample or calculation a bit differently. schematerial is my attempt at a translation layer: it proposes crosswalks between data models, with AI agents doing the first pass and a human signing off.
 
 
